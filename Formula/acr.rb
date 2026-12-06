@@ -1,7 +1,7 @@
 class Acr < Formula
   desc "GitHub-native package manager for coding-agent context"
   homepage "https://github.com/jbaruch/agentic-context-registry"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   livecheck do
@@ -11,21 +11,21 @@ class Acr < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.11.0/acr-darwin-arm64.tar.gz"
-      sha256 "bd641d76fbd8700062502e8b707950d0e7f37e566ced596d7dfec595532b216b"
+      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.12.0/acr-darwin-arm64.tar.gz"
+      sha256 "41abbabe39a2ba0a80dcba638ff8c48330b2a59d9f4eef161eddb20a5c554316"
     else
-      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.11.0/acr-darwin-amd64.tar.gz"
-      sha256 "babbcf448d9bbdd31cee428ee5c731ea9623b72d6829a763d0035685ef231eb5"
+      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.12.0/acr-darwin-amd64.tar.gz"
+      sha256 "b98fefb686c10a14423d311b47e039b01c063c526ed61911aed9f2875d4be2dc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.11.0/acr-linux-arm64.tar.gz"
-      sha256 "876eaa7c86134a3456a1407c308d1d23c075907abb68ad7e06c27d66dbfe3774"
+      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.12.0/acr-linux-arm64.tar.gz"
+      sha256 "b1028aeebc14a46d8fffba41bccf633b8d1503fe3ab1e09d7348d5bdc84a58a3"
     else
-      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.11.0/acr-linux-amd64.tar.gz"
-      sha256 "ca2e9a553356c284fc40263358d833f0ce06f7799464998b2346224a6214e89b"
+      url "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.12.0/acr-linux-amd64.tar.gz"
+      sha256 "be1d8d70285591f378a014df7cfc71028e3cb15a655a40de0c33709152c32163"
     end
   end
 
